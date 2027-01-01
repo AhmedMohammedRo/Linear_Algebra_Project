@@ -33,6 +33,7 @@ def run_comparison(X_train, X_test, y_train, y_test,
     y_pred_sk = sk.predict(X_test[:, 1:])
     evaluate("scikit-learn (reference)", y_test, y_pred_sk)
 
+                       
     print(f"{'='*65}")
 
     # Verify weights match sklearn
